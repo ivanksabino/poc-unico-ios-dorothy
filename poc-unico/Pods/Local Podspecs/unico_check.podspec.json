@@ -1,0 +1,33 @@
+{
+  "name": "unico_check",
+  "version": "2.1.3",
+  "summary": "Esta biblioteca visa implementar a tecnologia Unico.",
+  "description": "Esta biblioteca visa implementar a tecnologia Unico.",
+  "homepage": "https://developers.unico.io/docs/",
+  "license": {
+    "file": "../LICENSE"
+  },
+  "authors": {
+    "unico id tech": "suporte.unicocheck@unico.io"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": "Classes/**/*",
+  "dependencies": {
+    "Flutter": [],
+    "unicocheck-ios": [
+      "2.20.1"
+    ]
+  },
+  "static_framework": false,
+  "platforms": {
+    "ios": "12.0"
+  },
+  "pod_target_xcconfig": {
+    "DEFINES_MODULE": "YES",
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "i386"
+  },
+  "swift_versions": "5.4",
+  "swift_version": "5.4"
+}

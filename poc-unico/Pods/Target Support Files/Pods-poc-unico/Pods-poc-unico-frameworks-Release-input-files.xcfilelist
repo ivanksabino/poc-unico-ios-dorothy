@@ -1,0 +1,13 @@
+${PODS_ROOT}/Target Support Files/Pods-poc-unico/Pods-poc-unico-frameworks.sh
+${BUILT_PRODUCTS_DIR}/ShadowView/ShadowView.framework
+${BUILT_PRODUCTS_DIR}/unico_check/unico_check.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/AcessoBio.framework/AcessoBio
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/DeviceProfiling.framework/DeviceProfiling
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/FaceTecSDK.framework/FaceTecSDK
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/ShieldFraud.framework/ShieldFraud
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkBase.framework/UnicoSdkBase
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkLiveness.framework/UnicoSdkLiveness
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkLogger.framework/UnicoSdkLogger
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkPlugins.framework/UnicoSdkPlugins
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/USDK.framework/USDK
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/USDKResources.framework/USDKResources

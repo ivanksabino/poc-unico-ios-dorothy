@@ -1,0 +1,10 @@
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/AcessoBio.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/DeviceProfiling.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/FaceTecSDK.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/ShieldFraud.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkBase.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkLiveness.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkLogger.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/UnicoSdkPlugins.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/USDK.framework
+${PODS_XCFRAMEWORKS_BUILD_DIR}/unicocheck-ios/USDKResources.framework

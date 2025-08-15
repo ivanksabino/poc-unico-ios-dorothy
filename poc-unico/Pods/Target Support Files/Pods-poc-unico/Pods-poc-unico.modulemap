@@ -1,0 +1,6 @@
+framework module Pods_poc_unico {
+  umbrella header "Pods-poc-unico-umbrella.h"
+
+  export *
+  module * { export * }
+}
